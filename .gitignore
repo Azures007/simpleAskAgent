@@ -1,0 +1,41 @@
+# Python __pycache__
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment variables (actual secrets)
+.env
+.env.local
+
+# Storage directory (local data)
+/storage/
+
+# Temp test directories
+temp_*
+
+# Test files
+test_*.py
+
+# Requirements doc
+requirements.md
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Python build artifacts
+*.egg-info/
+dist/
+build/
